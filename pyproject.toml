@@ -84,7 +84,7 @@ dev = [
     "coverage>=7,<8",
     "djangorestframework>=3.18,<4.0",
     "fastmcp>=3.4,<5",
-    "httpx>=0.28.1,<0.29",
+    "httpx>=0.28.1,<0.30",
     "jsonschema>=4.26,<5",
     { include-group = "typing" },
     "playwright>=1.62,<2",
@@ -99,7 +99,7 @@ docs = [
     "mkdocs==1.6.1",
 ]
 typing = [
-    "mypy==2.4.0",
+    "mypy==2.4.1",
 ]
 
 [tool.setuptools.packages.find]
